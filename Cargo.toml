@@ -1,0 +1,50 @@
+[package]
+name = "japan-reverse-geocoder"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.81"
+authors = ["uiuifree"]
+license = "MIT OR Apache-2.0"
+description = "国土交通省の位置参照情報（大字・町丁目レベル）を同梱した日本の逆ジオコーディングライブラリ / Offline reverse geocoding for Japan using MLIT location reference data"
+repository = "https://github.com/uiuifree/japan-reverse-geocoder"
+documentation = "https://docs.rs/japan-reverse-geocoder"
+homepage = "https://github.com/uiuifree/japan-reverse-geocoder"
+readme = "README.md"
+keywords = ["geocoding", "reverse-geocoding", "japan", "address", "geospatial"]
+categories = ["science::geo", "data-structures"]
+include = [
+    "src/**",
+    "data/isj.bin",
+    "tests/**",
+    "benches/**",
+    "examples/**",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE-MIT",
+    "LICENSE-APACHE",
+]
+
+[workspace]
+members = [".", "tools/build-data"]
+
+[dependencies]
+jismeshcode = "0.3"
+miniz_oxide = "0.8"
+
+[dev-dependencies]
+criterion = "0.5"
+
+[features]
+default = ["embedded-data"]
+embedded-data = []
+
+[[bench]]
+name = "benchmarks"
+harness = false
+
+[package.metadata.docs.rs]
+all-features = true
+
+[profile.release]
+lto = true
+codegen-units = 1
