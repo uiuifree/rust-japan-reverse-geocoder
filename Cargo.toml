@@ -2,13 +2,13 @@
 name = "japan-reverse-geocoder"
 version = "0.1.0"
 edition = "2021"
-rust-version = "1.81"
+rust-version = "1.85"
 authors = ["uiuifree"]
 license = "MIT OR Apache-2.0"
 description = "国土交通省の位置参照情報（大字・町丁目レベル）を同梱した日本の逆ジオコーディングライブラリ / Offline reverse geocoding for Japan using MLIT location reference data"
-repository = "https://github.com/uiuifree/japan-reverse-geocoder"
+repository = "https://github.com/uiuifree/rust-japan-reverse-geocoder"
 documentation = "https://docs.rs/japan-reverse-geocoder"
-homepage = "https://github.com/uiuifree/japan-reverse-geocoder"
+homepage = "https://github.com/uiuifree/rust-japan-reverse-geocoder"
 readme = "README.md"
 keywords = ["geocoding", "reverse-geocoding", "japan", "address", "geospatial"]
 categories = ["science::geo", "data-structures"]

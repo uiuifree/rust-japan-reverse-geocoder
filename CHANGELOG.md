@@ -20,5 +20,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `embedded-data`フィーチャー（デフォルト有効）。無効時は`from_path`/`from_reader`/`from_bytes`でデータを実行時ロード
 - データ変換ツール`tools/build-data`（位置参照情報CSV → 圧縮バイナリ）
 
-[Unreleased]: https://github.com/uiuifree/japan-reverse-geocoder/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/uiuifree/japan-reverse-geocoder/releases/tag/v0.1.0
+[Unreleased]: https://github.com/uiuifree/rust-japan-reverse-geocoder/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/uiuifree/rust-japan-reverse-geocoder/releases/tag/v0.1.0

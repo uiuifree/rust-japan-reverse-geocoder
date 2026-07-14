@@ -2,7 +2,7 @@
 
 [![Crates.io](https://img.shields.io/crates/v/japan-reverse-geocoder.svg)](https://crates.io/crates/japan-reverse-geocoder)
 [![Documentation](https://docs.rs/japan-reverse-geocoder/badge.svg)](https://docs.rs/japan-reverse-geocoder)
-[![License](https://img.shields.io/crates/l/japan-reverse-geocoder.svg)](https://github.com/uiuifree/japan-reverse-geocoder#license)
+[![License](https://img.shields.io/crates/l/japan-reverse-geocoder.svg)](https://github.com/uiuifree/rust-japan-reverse-geocoder#license)
 
 日本国内の座標（緯度・経度）から大字・町丁目レベルの住所を検索する、オフライン動作の逆ジオコーディングライブラリです。
 
@@ -66,7 +66,7 @@ japan-reverse-geocoder = { version = "0.1", default-features = false }
 let geocoder = Geocoder::from_path("isj.bin")?;
 ```
 
-データファイル（`isj.bin`）は[GitHub Releases](https://github.com/uiuifree/japan-reverse-geocoder/releases)から取得するか、`tools/build-data`で生成できます。
+データファイル（`isj.bin`）は[GitHub Releases](https://github.com/uiuifree/rust-japan-reverse-geocoder/releases)から取得するか、`tools/build-data`で生成できます。
 
 ## 精度に関する注意
 
