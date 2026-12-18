@@ -25,7 +25,12 @@ jobs:
         with:
           toolchain: ${{ matrix.rust }}
       - name: Run tests
+        if: matrix.rust != '1.85.0'
         run: cargo test --all-features
+      # MSRV はライブラリのビルドで確かめる（dev-dependencies の criterion は 1.86 以上が要る）
+      - name: Build (MSRV)
+        if: matrix.rust == '1.85.0'
+        run: cargo build --all-features
       - name: Build without default features
         run: cargo build --no-default-features
 
